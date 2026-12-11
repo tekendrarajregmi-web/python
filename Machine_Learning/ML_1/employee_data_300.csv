@@ -1,0 +1,301 @@
+EmployeeID,Age,Gender,Department,Education,ExperienceYears,MonthlySalary,PerformanceScore,Attrition
+EMP001,24,Male,Marketing,PhD,1,75817,4,Yes
+EMP002,51,Male,Finance,Master's,25,114048,5,No
+EMP003,47,Female,Marketing,Bachelor's,0,53703,5,No
+EMP004,38,Female,IT,Master's,16,107574,4,No
+EMP005,38,Male,Sales,PhD,9,102601,2,No
+EMP006,55,Female,Sales,Master's,4,86412,5,No
+EMP007,24,Female,Operations,PhD,1,70717,4,Yes
+EMP008,48,Female,Sales,Master's,15,83854,1,No
+EMP009,29,Female,Sales,Master's,2,54955,1,Yes
+EMP010,24,Female,Finance,Bachelor's,0,57243,5,Yes
+EMP011,42,Female,HR,Master's,14,82581,2,No
+EMP012,60,Female,IT,Bachelor's,20,104815,4,No
+EMP013,50,Female,Sales,Bachelor's,3,55206,1,No
+EMP014,51,Female,Sales,Master's,8,64398,2,Yes
+EMP015,49,Male,IT,PhD,7,96466,2,Yes
+EMP016,52,Female,HR,PhD,20,103240,2,No
+EMP017,41,Male,HR,Bachelor's,15,82363,4,Yes
+EMP018,26,Male,HR,Master's,4,73722,5,Yes
+EMP019,54,Female,Sales,Master's,29,109556,5,Yes
+EMP020,39,Male,Marketing,Bachelor's,14,89982,4,No
+EMP021,41,Female,HR,Bachelor's,6,54398,2,No
+EMP022,35,Female,Operations,High School,1,53830,5,No
+EMP023,28,Female,Operations,Master's,4,69125,3,No
+EMP024,58,Female,Sales,Bachelor's,28,94765,3,Yes
+EMP025,52,Female,HR,PhD,30,121586,4,No
+EMP026,46,Female,Sales,Bachelor's,5,67357,4,No
+EMP027,37,Male,Operations,PhD,4,85090,5,Yes
+EMP028,53,Female,Finance,Bachelor's,1,67813,3,Yes
+EMP029,42,Male,Marketing,Master's,3,83922,4,No
+EMP030,38,Male,Sales,Bachelor's,9,79052,4,Yes
+EMP031,39,Male,Finance,Bachelor's,10,81403,2,No
+EMP032,30,Female,HR,Master's,3,68850,2,No
+EMP033,24,Male,Marketing,PhD,1,91136,4,Yes
+EMP034,43,Male,IT,Master's,19,127323,1,No
+EMP035,56,Male,Marketing,High School,14,62804,2,No
+EMP036,23,Female,Operations,Bachelor's,2,51914,4,No
+EMP037,55,Male,IT,High School,29,131194,5,No
+EMP038,54,Male,Finance,Bachelor's,9,75792,3,No
+EMP039,32,Female,IT,Master's,2,75542,2,No
+EMP040,46,Female,Marketing,Master's,24,105796,3,Yes
+EMP041,27,Female,IT,Master's,4,94941,4,No
+EMP042,51,Male,Operations,Master's,9,77483,3,Yes
+EMP043,49,Female,IT,Master's,18,107246,1,No
+EMP044,35,Female,Operations,Master's,7,69880,3,No
+EMP045,23,Male,Marketing,High School,2,46613,3,Yes
+EMP046,59,Female,Finance,Bachelor's,7,75243,4,No
+EMP047,38,Female,Marketing,Master's,17,116171,5,No
+EMP048,56,Male,Marketing,Master's,29,123882,5,No
+EMP049,48,Male,Operations,High School,5,61007,4,Yes
+EMP050,52,Male,HR,Bachelor's,5,54776,2,No
+EMP051,51,Male,Finance,Master's,16,103498,3,No
+EMP052,28,Female,IT,High School,0,56405,1,Yes
+EMP053,35,Male,Finance,Bachelor's,4,59238,5,Yes
+EMP054,39,Male,IT,Master's,8,91353,5,No
+EMP055,40,Female,Finance,Master's,19,101125,5,No
+EMP056,22,Female,Finance,Bachelor's,1,51251,2,Yes
+EMP057,42,Female,Sales,Master's,3,58232,2,No
+EMP058,27,Female,Sales,Bachelor's,6,77674,5,No
+EMP059,50,Female,Marketing,Master's,2,69288,3,No
+EMP060,48,Female,Marketing,Bachelor's,20,103833,4,No
+EMP061,57,Male,Sales,Master's,26,112676,3,No
+EMP062,50,Female,Finance,Bachelor's,26,119277,3,No
+EMP063,35,Male,Operations,Bachelor's,3,53893,4,No
+EMP064,59,Male,IT,Master's,27,138867,5,No
+EMP065,37,Male,IT,Bachelor's,1,79100,2,Yes
+EMP066,34,Male,IT,Bachelor's,7,86163,5,Yes
+EMP067,57,Female,Finance,Bachelor's,14,94316,2,No
+EMP068,35,Male,Sales,Master's,4,74163,3,No
+EMP069,24,Female,Marketing,Master's,0,65753,5,Yes
+EMP070,39,Male,Finance,PhD,14,104940,5,No
+EMP071,52,Female,HR,Bachelor's,10,64311,5,No
+EMP072,28,Female,Operations,Bachelor's,5,60805,2,No
+EMP073,39,Male,Marketing,Bachelor's,7,75489,5,Yes
+EMP074,26,Female,HR,Master's,2,61652,5,Yes
+EMP075,48,Male,HR,PhD,24,114986,5,No
+EMP076,40,Female,HR,Master's,1,62193,1,No
+EMP077,34,Female,IT,Master's,10,107127,4,No
+EMP078,30,Male,IT,Bachelor's,7,101063,5,No
+EMP079,43,Male,Operations,PhD,8,95138,4,No
+EMP080,47,Female,Sales,Bachelor's,7,57790,2,Yes
+EMP081,58,Female,Sales,Bachelor's,0,67585,4,Yes
+EMP082,38,Female,Marketing,Bachelor's,16,78483,1,Yes
+EMP083,27,Male,Finance,High School,6,76114,3,No
+EMP084,54,Male,Operations,Bachelor's,7,67875,4,No
+EMP085,46,Female,Marketing,High School,0,45114,3,Yes
+EMP086,49,Female,Sales,Bachelor's,3,48546,4,No
+EMP087,24,Female,Sales,Master's,0,59999,2,Yes
+EMP088,33,Female,Operations,Bachelor's,10,61884,4,Yes
+EMP089,51,Male,Marketing,Bachelor's,27,114171,4,Yes
+EMP090,54,Male,Operations,PhD,4,89617,4,Yes
+EMP091,38,Female,IT,Master's,13,99021,2,No
+EMP092,53,Male,Operations,Bachelor's,5,62313,2,No
+EMP093,54,Female,Finance,Bachelor's,11,79922,2,No
+EMP094,36,Female,IT,Master's,9,94800,3,No
+EMP095,56,Female,Finance,Bachelor's,22,112021,3,Yes
+EMP096,32,Female,Marketing,Bachelor's,10,72930,2,Yes
+EMP097,30,Female,IT,PhD,0,103177,3,No
+EMP098,48,Male,Sales,Bachelor's,5,57824,2,Yes
+EMP099,46,Male,Operations,Master's,7,79795,2,No
+EMP100,26,Female,HR,Master's,1,64281,4,Yes
+EMP101,54,Male,Sales,Master's,30,126170,5,No
+EMP102,28,Male,Sales,Bachelor's,6,59869,2,No
+EMP103,53,Male,HR,Bachelor's,9,70453,5,Yes
+EMP104,21,Male,Operations,Bachelor's,0,52191,3,Yes
+EMP105,52,Female,Marketing,Bachelor's,30,101547,1,No
+EMP106,52,Male,IT,Master's,15,112834,2,Yes
+EMP107,52,Male,Operations,Bachelor's,15,80951,1,No
+EMP108,47,Male,Operations,Master's,11,82354,1,No
+EMP109,39,Female,HR,Master's,2,72558,2,Yes
+EMP110,49,Female,Operations,Master's,27,120745,3,No
+EMP111,32,Female,IT,Bachelor's,0,73175,4,No
+EMP112,52,Female,Operations,Bachelor's,5,61011,1,Yes
+EMP113,43,Female,Finance,PhD,5,92234,5,No
+EMP114,39,Female,Finance,Master's,5,83363,2,Yes
+EMP115,41,Male,IT,Master's,2,78801,1,Yes
+EMP116,43,Female,Operations,PhD,0,83140,4,No
+EMP117,22,Male,IT,Master's,1,89145,4,No
+EMP118,26,Female,IT,Bachelor's,5,83273,4,Yes
+EMP119,30,Male,IT,Master's,1,89555,1,Yes
+EMP120,25,Female,Marketing,Bachelor's,1,40005,1,Yes
+EMP121,38,Male,IT,Master's,9,83301,2,No
+EMP122,47,Female,Operations,PhD,25,120570,3,Yes
+EMP123,47,Female,Finance,Bachelor's,18,103423,5,No
+EMP124,39,Female,IT,Bachelor's,14,99153,2,No
+EMP125,55,Male,IT,High School,18,84515,1,Yes
+EMP126,43,Female,IT,PhD,9,110637,5,Yes
+EMP127,24,Male,Finance,Bachelor's,0,77424,1,Yes
+EMP128,51,Male,Marketing,High School,26,96969,1,No
+EMP129,43,Female,IT,Bachelor's,18,107587,3,No
+EMP130,46,Female,Operations,High School,0,40926,3,No
+EMP131,43,Female,IT,Bachelor's,16,101837,4,No
+EMP132,43,Female,Marketing,Bachelor's,1,47495,5,No
+EMP133,24,Female,Operations,Bachelor's,2,62003,5,No
+EMP134,43,Female,Marketing,High School,18,84518,2,No
+EMP135,52,Male,Marketing,Bachelor's,4,56770,5,No
+EMP136,33,Female,Operations,Bachelor's,5,59170,4,No
+EMP137,45,Female,IT,High School,3,58697,1,Yes
+EMP138,22,Male,IT,Master's,1,81642,5,No
+EMP139,34,Male,IT,Bachelor's,12,92374,1,No
+EMP140,38,Female,Sales,Bachelor's,1,41209,3,Yes
+EMP141,60,Female,Marketing,Bachelor's,12,84699,4,No
+EMP142,29,Female,Finance,Bachelor's,8,84876,2,Yes
+EMP143,32,Male,Operations,High School,3,45842,2,Yes
+EMP144,37,Male,IT,Bachelor's,2,60235,3,No
+EMP145,60,Female,Marketing,Master's,15,89625,5,No
+EMP146,55,Female,IT,High School,15,98830,2,No
+EMP147,22,Female,HR,Bachelor's,1,35154,4,No
+EMP148,30,Male,Marketing,Bachelor's,3,59967,3,No
+EMP149,53,Female,Operations,Bachelor's,29,93339,1,Yes
+EMP150,23,Female,Finance,Bachelor's,1,76231,4,Yes
+EMP151,55,Female,IT,Master's,8,96274,5,No
+EMP152,32,Female,Finance,Master's,11,98627,3,Yes
+EMP153,57,Male,IT,Bachelor's,28,124758,1,No
+EMP154,32,Female,Operations,Bachelor's,5,71253,1,No
+EMP155,38,Female,Marketing,Bachelor's,0,55579,3,Yes
+EMP156,47,Male,IT,Bachelor's,16,105432,3,No
+EMP157,26,Male,IT,Master's,3,78004,3,No
+EMP158,43,Female,IT,Bachelor's,3,85932,2,Yes
+EMP159,41,Female,Operations,Bachelor's,13,71076,3,Yes
+EMP160,52,Male,Sales,PhD,26,112074,2,No
+EMP161,60,Female,Marketing,High School,3,55044,4,No
+EMP162,47,Male,Finance,Bachelor's,19,92059,4,Yes
+EMP163,37,Male,Finance,Master's,2,83001,4,No
+EMP164,37,Male,IT,Bachelor's,12,98772,1,No
+EMP165,37,Female,Operations,High School,7,62250,5,No
+EMP166,53,Male,HR,Bachelor's,0,36277,1,Yes
+EMP167,33,Male,Finance,PhD,12,108333,5,Yes
+EMP168,27,Female,Marketing,High School,1,51394,1,No
+EMP169,34,Male,Finance,Bachelor's,8,68254,3,No
+EMP170,21,Male,Operations,High School,0,32876,1,Yes
+EMP171,25,Male,IT,Bachelor's,0,76535,1,No
+EMP172,24,Female,Sales,Master's,3,72090,4,Yes
+EMP173,51,Female,Sales,Bachelor's,22,98283,4,No
+EMP174,49,Male,Sales,Master's,23,113816,1,No
+EMP175,48,Female,IT,Master's,12,111479,5,No
+EMP176,39,Male,IT,Master's,8,100205,2,No
+EMP177,49,Male,HR,High School,18,91575,2,No
+EMP178,27,Male,HR,Master's,5,65703,2,No
+EMP179,57,Female,Sales,Master's,26,104214,3,No
+EMP180,41,Male,Finance,Bachelor's,0,66394,1,No
+EMP181,58,Female,Finance,Master's,20,115072,3,No
+EMP182,27,Male,Sales,Master's,0,57512,2,Yes
+EMP183,40,Female,Sales,Bachelor's,5,52173,1,Yes
+EMP184,48,Female,IT,PhD,23,146768,2,Yes
+EMP185,40,Male,Finance,Bachelor's,5,80087,4,No
+EMP186,38,Male,HR,Master's,14,81874,4,No
+EMP187,27,Male,IT,PhD,3,101011,2,No
+EMP188,36,Female,Sales,Bachelor's,3,56835,2,Yes
+EMP189,30,Male,Sales,Master's,3,68429,4,No
+EMP190,33,Male,IT,Bachelor's,6,90535,4,No
+EMP191,48,Male,Finance,Master's,21,108356,5,Yes
+EMP192,46,Male,Finance,Master's,15,109068,5,No
+EMP193,45,Female,Marketing,Bachelor's,23,115390,5,No
+EMP194,35,Female,Finance,Bachelor's,13,97263,5,No
+EMP195,59,Male,Finance,Bachelor's,23,105766,3,Yes
+EMP196,24,Male,HR,High School,2,40250,2,No
+EMP197,34,Female,Marketing,High School,4,50527,2,No
+EMP198,25,Female,Sales,Bachelor's,2,54022,2,No
+EMP199,34,Male,Sales,High School,1,45955,4,No
+EMP200,59,Male,Finance,Bachelor's,11,95014,4,No
+EMP201,35,Female,HR,Master's,13,74867,5,No
+EMP202,57,Male,Sales,Master's,13,88834,1,No
+EMP203,40,Male,Marketing,Master's,2,66942,3,No
+EMP204,48,Female,Operations,Bachelor's,18,86238,2,No
+EMP205,39,Female,Operations,Master's,18,90111,5,Yes
+EMP206,31,Male,Sales,Master's,9,86700,2,Yes
+EMP207,51,Female,Sales,Bachelor's,8,73519,1,No
+EMP208,59,Female,Marketing,Bachelor's,14,88917,3,No
+EMP209,31,Female,HR,Master's,5,61996,5,No
+EMP210,52,Male,Operations,Bachelor's,7,75003,5,No
+EMP211,31,Female,Sales,Bachelor's,2,56833,1,No
+EMP212,49,Female,IT,PhD,6,88763,2,No
+EMP213,52,Female,IT,High School,30,115229,1,Yes
+EMP214,38,Male,Operations,High School,13,68151,2,No
+EMP215,50,Male,IT,PhD,25,139892,3,No
+EMP216,31,Female,HR,Master's,8,73840,2,No
+EMP217,24,Female,HR,Bachelor's,3,54838,1,No
+EMP218,24,Female,IT,Master's,0,93315,3,No
+EMP219,38,Male,HR,Master's,15,91982,1,Yes
+EMP220,57,Male,Marketing,Bachelor's,2,38730,2,Yes
+EMP221,26,Female,IT,Master's,2,80777,1,No
+EMP222,39,Female,Operations,Bachelor's,11,68047,1,No
+EMP223,49,Male,Operations,High School,10,49735,3,No
+EMP224,29,Male,Sales,Master's,1,69059,5,Yes
+EMP225,49,Female,IT,Bachelor's,5,93541,4,No
+EMP226,33,Female,Finance,Master's,10,82794,1,No
+EMP227,53,Male,IT,Master's,9,97954,1,Yes
+EMP228,44,Male,HR,High School,7,46389,2,No
+EMP229,42,Male,Operations,Master's,20,95096,4,No
+EMP230,28,Female,Operations,Bachelor's,1,66941,4,Yes
+EMP231,39,Female,Marketing,Master's,17,96402,5,No
+EMP232,55,Male,HR,Bachelor's,28,102835,2,Yes
+EMP233,21,Male,Marketing,Master's,0,49301,1,No
+EMP234,51,Male,Marketing,Bachelor's,18,98836,1,No
+EMP235,40,Female,Sales,Bachelor's,3,60018,1,No
+EMP236,49,Male,Finance,Master's,4,78322,1,Yes
+EMP237,47,Female,IT,Master's,7,103228,5,No
+EMP238,38,Female,IT,Master's,10,89331,2,No
+EMP239,33,Male,Sales,Master's,1,76677,5,Yes
+EMP240,46,Male,IT,PhD,11,108532,3,Yes
+EMP241,26,Male,IT,Bachelor's,0,72571,3,Yes
+EMP242,44,Male,Operations,Bachelor's,12,71158,3,No
+EMP243,24,Female,Operations,High School,0,43535,5,No
+EMP244,46,Male,Finance,Master's,18,109662,1,No
+EMP245,46,Female,Operations,Bachelor's,1,52991,1,No
+EMP246,24,Female,Operations,Bachelor's,0,57562,3,No
+EMP247,51,Male,IT,Bachelor's,5,81138,2,No
+EMP248,37,Male,Sales,Master's,14,91792,3,No
+EMP249,52,Male,Sales,Bachelor's,1,54668,4,No
+EMP250,22,Female,IT,Master's,0,98608,3,Yes
+EMP251,28,Male,Marketing,Bachelor's,4,51424,2,No
+EMP252,40,Female,Sales,PhD,10,96026,2,No
+EMP253,28,Male,Sales,Bachelor's,5,74375,4,No
+EMP254,34,Male,IT,Bachelor's,11,86034,2,No
+EMP255,47,Male,IT,Master's,10,116604,3,Yes
+EMP256,26,Female,Operations,PhD,4,84168,3,No
+EMP257,48,Female,IT,Bachelor's,8,96997,4,No
+EMP258,25,Female,IT,Bachelor's,4,83196,4,No
+EMP259,28,Male,HR,Master's,4,65679,3,No
+EMP260,44,Male,Sales,Master's,17,90334,2,Yes
+EMP261,52,Female,Finance,Bachelor's,27,116533,2,Yes
+EMP262,27,Male,Sales,Bachelor's,5,72808,3,Yes
+EMP263,32,Male,IT,Master's,10,100469,2,Yes
+EMP264,58,Female,IT,Master's,16,107219,4,Yes
+EMP265,60,Female,Operations,Master's,1,67770,2,No
+EMP266,44,Male,Finance,Master's,11,104048,4,Yes
+EMP267,38,Male,Finance,Bachelor's,3,78782,4,Yes
+EMP268,34,Female,Finance,PhD,12,114418,5,No
+EMP269,45,Male,Marketing,Master's,5,69503,1,No
+EMP270,44,Male,IT,Master's,5,87297,4,No
+EMP271,32,Male,HR,Bachelor's,2,44922,1,No
+EMP272,21,Male,Sales,Bachelor's,0,40751,2,No
+EMP273,27,Male,HR,Master's,4,65258,1,No
+EMP274,59,Female,Operations,High School,17,70415,1,No
+EMP275,37,Female,Sales,PhD,16,93120,1,No
+EMP276,40,Female,Marketing,Bachelor's,8,47110,1,No
+EMP277,39,Male,Operations,Master's,5,65868,5,No
+EMP278,52,Female,Sales,Master's,1,69045,1,Yes
+EMP279,23,Female,Operations,Bachelor's,0,46547,2,Yes
+EMP280,24,Male,Finance,Bachelor's,1,73124,4,No
+EMP281,32,Female,Operations,Master's,11,75665,5,No
+EMP282,40,Female,HR,Master's,10,91670,5,Yes
+EMP283,47,Female,Sales,Bachelor's,24,92591,1,Yes
+EMP284,40,Female,Sales,Master's,2,72230,5,No
+EMP285,38,Female,IT,PhD,1,110880,4,Yes
+EMP286,58,Male,Sales,Bachelor's,25,106015,1,No
+EMP287,27,Female,Operations,Bachelor's,0,50854,3,No
+EMP288,43,Female,Finance,Bachelor's,1,68247,5,Yes
+EMP289,42,Male,IT,Bachelor's,8,84321,2,No
+EMP290,39,Female,HR,Bachelor's,17,81569,1,Yes
+EMP291,53,Male,IT,Bachelor's,21,114663,5,Yes
+EMP292,31,Male,IT,Master's,1,85633,5,No
+EMP293,59,Male,Operations,Bachelor's,25,111870,5,No
+EMP294,34,Female,Sales,PhD,11,93600,5,Yes
+EMP295,42,Female,HR,Bachelor's,17,101297,5,No
+EMP296,41,Male,Finance,Bachelor's,18,100035,3,No
+EMP297,54,Female,IT,Master's,7,104497,1,No
+EMP298,38,Male,HR,Master's,17,94901,4,No
+EMP299,32,Female,Marketing,Bachelor's,3,67340,2,No
+EMP300,21,Female,Finance,Bachelor's,0,61927,3,No
